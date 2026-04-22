@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Untuk Kamu</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(to bottom, #fbeee6, #f7d9c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* SLIDE */
+.slide {
+  display: none;
+}
+
+.active {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* AMPOP */
+.envelope {
+  width: 280px;
+  height: 170px;
+  background: #d6a77a;
+  position: relative;
+  cursor: pointer;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.envelope:hover {
+  transform: scale(1.07);
+}
+
+.envelope::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 140px solid transparent;
+  border-right: 140px solid transparent;
+  border-bottom: 85px solid #c08a5b;
+}
+
+/* POLAROID */
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.polaroid {
+  width: 120px;
+  background: white;
+  padding: 10px 10px 25px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.25);
+  animation: fadeIn 1s ease;
+}
+
+.polaroid img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+
+/* SURAT */
+.letter {
+  width: 420px;              /* lebih lebar */
+  max-height: 520px;         /* lebih tinggi */
+  overflow-y: auto;
+  padding: 25px;
+  background: #fffdf7;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  animation: fadeIn 1s ease;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* SCROLL */
+.letter::-webkit-scrollbar {
+  width: 6px;
+}
+.letter::-webkit-scrollbar-thumb {
+  background: #d6a77a;
+  border-radius: 10px;
+}
+
+/* ANIMASI */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SLIDE 1 -->
+<div class="slide active" id="slide1">
+  <div class="envelope" onclick="openLetter()"></div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide" id="slide2">
+
+  <!-- KIRI -->
+  <div class="side">
+    <div class="polaroid"><img src="t.jpg"></div>
+    <div class="polaroid"><img src="u.jpg"></div>
+    <div class="polaroid"><img src="i.jpg"></div>
+  </div>
+
+  <!-- SURAT -->
+  <div class="letter">
+    <h2>Untuk Kamu 💌</h2>
+
+<p>
+Halo, wanitaku yang paling aku sayang...<br><br>
+
+Gimana kabar kamu?  
+Semoga kamu selalu baik-baik aja ya.<br><br>
+
+Oh iya, aku sebenarnya punya hadiah buat kamu.  
+Hadiah ini udah aku siapin dari lama, niatnya aku pengen kasih surprise ke kamu setelah kita naik gunung.<br><br>
+
+Tapi ternyata kita malah dihadapkan sama masalah...  
+Jujur, aku sedih. Aku nggak pernah nyangka kalau kehilangan kamu itu bakal jadi bagian dari hidup aku.  
+Karena di skenario hidup aku, kamu selalu ada.<br><br>
+
+Mungkin semua ini terjadi juga karena kesalahan aku.  
+Dan aku terima itu... walaupun kalau dibilang sakit, ya memang sakit banget.<br><br>
+
+Tapi aku nggak mau egois.  
+Aku cuma pengen kamu bahagia, dengan cara apa pun itu.<br><br>
+
+Maafin aku ya...  
+Di sini aku tetap pegang janji kita dulu,  
+bahwa kita nggak akan ninggalin satu sama lain, bahkan di saat terburuk sekalipun.<br><br>
+
+Aku tetap di sini, nunggu kamu.  
+Aku nggak akan maksa kamu buat balik dengan cepat.<br><br>
+
+Tapi satu hal yang harus kamu tahu...  
+Kamu selalu punya seseorang yang sayang sama kamu,  
+bahkan mungkin lebih dari dirinya sendiri.<br><br>
+
+Aku nggak pergi.  
+Aku akan tetap di sini, berusaha memperbaiki semua yang pernah rusak.  
+Sampai nanti, kalau kamu kembali...  
+kamu bisa ngerasain lagi kenyamanan dan rasa sayang itu.<br><br>
+
+Ingat ya, rasa sayang aku nggak pernah habis buat kamu.<br><br>
+
+Aku tidak pernah menyalahkan kamu atas semua ini.  
+Aku yang salah, karena terlalu berharap pada cinta yang ada di hatimu.  
+Senang rasanya bisa memperjuangkan seseorang seindah kamu,  
+meski harus menelan mentah-mentah seporsi takdir kekalahan ini.<br><br>
+
+Aku selalu berdoa untuk kehidupanmu.  
+Semoga hatimu tidak merasakan hal yang sama seperti yang aku rasakan sekarang.<br><br>
+
+Hadiah ini... tolong diterima ya.  
+Aku akan terus berusaha, terus buktiin ke kamu,  
+kalau aku selalu sayang kamu.<br><br>
+
+In another life...  
+cintai aku sekali lagi ya.  
+Jangan tinggalin aku di kondisi seperti ini.<br><br>
+
+Give me one last chance...  
+aku bakal perjuangin kamu dengan seluruh sisa tenaga aku.  
+Aku bakal buktiin ke kamu kalau aku sayang kamu,  
+dan aku nggak pernah main-main sama kamu.<br><br>
+
+Semoga kamu suka hadiahnya ❤️
+</p>
+
+  </div>
+
+  <!-- KANAN -->
+  <div class="side">
+    <div class="polaroid"><img src="a.jpg"></div>
+    <div class="polaroid"><img src="y.jpg"></div>
+    <div class="polaroid"><img src="g.jpg"></div>
+  </div>
+
+</div>
+
+<script>
+function openLetter() {
+  document.getElementById("slide1").classList.remove("active");
+  document.getElementById("slide2").classList.add("active");
+}
+</script>
+
+</body>
+</html>
